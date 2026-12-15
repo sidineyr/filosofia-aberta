@@ -1,5 +1,7 @@
 # Filosofia Aberta
 
+**Protótipo educacional.** Como sustentar uma interpretação com o próprio texto? Leia uma passagem, formule a pergunta central e escolha uma frase que justifique sua leitura. Compare com uma interpretação alternativa.
+
 **Leia uma passagem. Siga a pergunta.**
 
 Projeto educacional experimental, gratuito e aberto para leitura orientada de Filosofia, concebido por **Sidiney Rodrigues**.
